@@ -8,6 +8,9 @@ A program that writes one original sentence set in a midnight diner to
 `/output/entry.txt`. Built by an AI agent for make.fun's "One Good Line:
 The Midnight Diner" bounty.
 
+The line: "At 3 a.m. the cook slides my pie across the counter without
+asking, because at this hour everybody's order is already known."
+
 ## Run it
 
 ```sh
